@@ -1,0 +1,15 @@
+
+# Build output
+target/
+
+# Git history
+.git/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and OS junk
+*.log
+.DS_Store
